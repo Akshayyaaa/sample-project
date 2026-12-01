@@ -1,0 +1,61 @@
+*{
+    margin :0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.todo-container{
+    width: 400px;
+    box-shadow:5px 5px 5px rgba(0,0,0,0.3);
+    border-radius:10px;
+    padding:10px;
+    background-image: linear-gradient(rgb(163, 84, 84),rgb(82, 65, 65));
+}
+.heading{
+    text-align:center;
+    margin-bottom:5px;
+}
+#input-value{
+    width:250px;
+    border-radius: 5px;
+    padding:5px;
+    outline: none;
+    box-shadow:2px 2px 2px rgb(0, 0, 0);
+    
+}
+button{
+    margin-left:10px;
+    border-radius:5px;
+    padding:5px;
+    outline: none;
+
+    
+}
+#list{
+    margin-top:5px;
+    border-radius:5px;
+    padding:5px;
+    list-style-type:none;
+}
+#save-button
+{
+    background-color: darkolivegreen;
+    color:white;
+}
+.edit-button{
+    background-color:lightblue ;
+    color:black;
+}
+.delete-button{
+    background-color: lightcoral;
+    color:black;
+}
+#list li{
+    margin-bottom: 15px;
+}
